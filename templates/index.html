@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoltWorks · Energy studio</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/night.css">
+<link rel="icon" href="/static/bolt.svg">
+</head>
+<body>
+<aside>
+ <a class="brand" href="#overview"><img src="/static/bolt.svg" width="34" height="34" alt="">VoltWorks</a>
+ <nav aria-label="Pages">
+  <small>Workspace</small>
+  <a href="#overview"><i data-i="grid"></i>Overview</a>
+  <a href="#lab"><i data-i="sliders"></i>Scenario lab</a>
+  <a href="#game"><i data-i="target"></i>Beat the model</a>
+  <small>Analysis</small>
+  <a href="#models"><i data-i="chart"></i>Model scores</a>
+  <a href="#data"><i data-i="database"></i>Data quality</a>
+  <a href="#batch"><i data-i="file"></i>CSV forecasts</a>
+ </nav>
+ <div class="base">
+  <button id="help"><i data-i="help"></i>Quick guide</button>
+  <div class="site"><i data-i="factory"></i><div>Steel mill 01<span>South Korea · 2018</span></div></div>
+ </div>
+</aside>
+<main>
+<header><div><div class="kicker"><span class="dot"></span> Historical replay</div><h1 id="title">Shift overview</h1></div>
+ <div class="tools">
+ <div class="picker"><button id="backDay" aria-label="Previous day">‹</button><input type="date" id="day" aria-label="Replay date" min="2018-11-01" max="2018-12-31" value="2018-11-12"><button id="nextDay" aria-label="Next day">›</button></div>
+ <button class="dark" id="settings"><i data-i="settings"></i>Settings</button>
+ </div>
+</header>
+<p id="loading">Loading energy history…</p>
+<section id="overview" hidden>
+ <div class="hero">
+  <div class="eyebrow"><span class="pulse"></span> Next hour forecast</div>
+  <div class="big"><span id="kwh"></span> <span>kWh</span></div>
+  <div class="hero-detail"><strong id="time"></strong><span id="badge"></span></div>
+  <div class="hero-bottom"><button id="reveal" class="lime">Reveal actual <i data-i="eye"></i></button>
+  <span id="result"></span></div>
+ </div>
+ <div class="three" id="numbers">
+  <article><div class="stat-icon"><i data-i="wallet"></i></div><div>Estimated cost<strong id="bill"></strong><span id="rateText"></span></div></article>
+  <article><div class="stat-icon"><i data-i="trend"></i></div><div>Change from last hour<strong id="delta"></strong><span id="last"></span></div></article>
+  <article><div class="stat-icon"><i data-i="target"></i></div><div>Alert accuracy<strong id="accuracy"></strong><span id="which"></span></div></article>
+ </div>
+ <div class="columns">
+  <article class="plot">
+   <div class="line"><h2>Energy timeline</h2><div class="group"><button id="prev" aria-label="Previous hour">‹</button><button id="play" aria-label="Play hourly replay">▶</button><button id="next" aria-label="Next hour">›</button></div></div>
+   <div class="key"><b></b>Meter <b></b>Forecast <b></b>Yesterday <span>kWh</span></div>
+   <div id="timeline"></div>
+   <label class="scrub"><output id="hourLabel"></output><input type="range" id="hour" min="0" max="23" value="15" aria-label="Hour starting"></label>
+  </article>
+  <article class="insight"><div class="eyebrow"><i data-i="bulb"></i> Shift notes</div>
+   <h2 id="adviceTitle"></h2><p id="advice"></p>
+   <div class="meter"><div id="level"></div><b></b></div><div class="scale"><span>0</span><span id="threshold"></span></div>
+   <a class="action" href="#lab">Try a scenario <i data-i="arrow"></i></a>
+  </article>
+ </div>
+</section>
+<section id="lab" hidden>
+ <p>Change one reading at a time to see how the amount and alert respond. Your changes stay in this experiment.</p>
+ <div class="columns lab">
+  <article><div class="line"><h2>Meter history</h2><button id="reset">Reset</button></div>
+   <label>Hour to forecast<select id="labHour"></select></label>
+   <form id="scenario"><div id="inputs"></div><button class="dark">Run scenario <i data-i="arrow"></i></button></form>
+  </article>
+  <div><article class="pitch"><div class="eyebrow">Your scenario</div><h2 id="simAmount"></h2><div id="simAlert"></div><p id="simCost"></p></article>
+  <article><h2>What changed?</h2><p id="change"></p><p id="simNote"></p><small>Only the alert uses the two and three hour readings. The amount uses the previous hour, yesterday, last week and the calendar.</small></article></div>
+ </div>
+</section>
+<section id="game" hidden>
+ <article class="pitch">
+  <div class="eyebrow">Forecast challenge · independent rounds</div>
+  <h2 id="round"></h2>
+  <p>Can you get closer to the meter than linear regression? Guess the next hour using only past readings.</p>
+  <div class="clues" id="clues"></div>
+  <form id="guessForm"><label>Your estimate (kWh)<input id="guess" type="number" min="0" max="10000" step="any" required></label><button class="lime">Check my guess</button></form>
+  <div id="answer" hidden><h3 id="won"></h3><p id="dist"></p><button id="again" class="lime">Next round →</button></div>
+ </article>
+ <article><div class="line"><h2>Scorecard</h2><button id="newGame">Restart</button></div><p id="score"></p><small>Smaller absolute error wins. Scores reset when you reload. These examples come from the test period and do not change the models.</small></article>
+</section>
+<section id="models" hidden>
+ <p>Two questions, two types of model. Compare high-use alerts first, then check how close the energy estimates were.</p>
+ <article><div class="line"><h2>Will use be high?</h2><select id="model" aria-label="Alert model"></select></div>
+  <p id="choiceText"></p>
+  <div class="line"><div class="group"><button id="test" class="selected">Test · Nov–Dec</button><button id="valid">Validation · Sep–Oct</button></div><button id="scoresOut"><i data-i="download"></i>CSV</button></div>
+  <div class="scroll"><table id="table"></table></div>
+  <p>Green cells lead each metric. Accuracy counts all correct calls. Precision measures how many alerts were right. Recall measures how many high hours we caught. F1 balances precision and recall.</p>
+ </article>
+ <article><h2 id="byModel"></h2><div id="matrix" class="clues"></div><p id="baseline"></p></article>
+ <article><h2>How much energy?</h2><div id="energyScores" class="clues"></div><p id="why"></p></article>
+</section>
+<section id="data" hidden>
+ <p>Follow one year of readings from the original CSV to the inputs for each model.</p>
+ <article><h2>Meter audit</h2><div class="clues" id="audit"></div>
+ <p>The last reading of each day says 00:00 on the same date as 23:45. We treat readings as interval ends, so we move only those trailing midnights to the next day.</p>
+ <div class="two" id="clocks"></div><p id="fixed"></p></article>
+ <article><div class="line"><h2>Monthly energy</h2><small>MWh · 2018</small></div><div id="bars"></div><p id="monthly"></p></article>
+ <article><h2>How the split works</h2><div class="split"><span>Train<br>Jan–Aug</span><span>Validate<br>Sep–Oct</span><span>Test<br>Nov–Dec</span></div>
+ <p>First week reserved for history. Select the alert model on validation F1, then retrain through October. Each test prediction sees only measurements from completed hours.</p>
+ <a href="https://doi.org/10.24432/C52G8C" target="_blank" rel="noopener">UCI · Steel Industry Energy Consumption ↗</a></article>
+</section>
+<section id="batch" hidden>
+ <article><h2>Forecast a file</h2><p>One row per target hour. Each row needs its own five measured inputs, so this is a set of one-hour forecasts, not a day-ahead prediction.</p>
+ <a class="action" href="/example.csv" download><i data-i="download"></i>Download sample CSV</a>
+ <form id="batchForm"><label class="drop">Choose a CSV from this device<input id="file" type="file" accept=".csv" required></label>
+ <p id="exportInfo"></p><button class="dark">Export predictions <i data-i="download"></i></button></form>
+ <p id="batchStatus" role="status"></p></article>
+ <article><h2>Input checklist</h2><p>Use the exact sample headers. Target time must be unique and on the hour (YYYY-MM-DD HH:00). Energy inputs are in kWh for 1, 2, 3, 24 and 168 hours ago. Use non-negative numbers up to 10,000. Stay near the historical range for meaningful results.</p>
+ <small>UTF-8 CSV · up to 10,000 rows · below 2 MB · processed in memory on this computer</small></article>
+</section>
+<footer>VoltWorks Studio　 /　 2018 meter archive　 •　 One-hour estimates, not live readings.</footer>
+</main>
+<dialog id="config"><form id="options"><div class="line"><h2>Settings</h2><button type="button" data-close aria-label="Close">×</button></div>
+<label>Electricity price in EGP per kWh<input id="rate" type="number" min="0" max="10000" step="0.01" value="2" required></label>
+<p>Example flat price for the demo, not the factory’s bill. This changes cost only.</p>
+<label>High-use classifier<select id="classifier"></select></label>
+<p>The alert model is independent of the linear energy estimate.</p>
+<button class="dark">Apply settings</button></form></dialog>
+<dialog id="guide"><div class="line"><h2>Quick guide</h2><button data-close aria-label="Close">×</button></div>
+<p>One kilowatt-hour (kWh) is the energy a 1,000-watt device uses in one hour.</p>
+<p><b>1.</b> Choose a test day, then scrub the timeline. The orange marker estimates consumption for the selected hour.</p>
+<p><b>2.</b> Reveal the actual reading. The gap is the model’s error for this hour. Yesterday’s line gives context.</p>
+<p><b>3.</b> Try changing a reading in Scenario lab, or take a blind guess in Beat the model.</p>
+<p>High use starts at 218.645 kWh, the top quarter of early training hours. This is a statistical label, not an equipment limit.</p></dialog>
+<script src="/static/common.js"></script><script src="/static/overview.js"></script><script src="/static/tools.js"></script><script src="/static/analysis.js"></script><script src="/static/start.js"></script>
+</body></html>

@@ -1,0 +1,120 @@
+<!doctype html><html lang="ar"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VoltWorks | دليل النوتبوك</title>
+<style>body{margin:0;background:#09151d;color:#d5e4e8;font:17px/1.85 -apple-system,Arial,sans-serif}main{margin:auto;max-width:880px;padding:4vw}a{color:#77e9c8}code,pre{direction:ltr;font:14px/1.6 ui-monospace,monospace}code{color:#d4f699;unicode-bidi:isolate}h1,h2{line-height:1.35;letter-spacing:-.5px}h2{margin-top:56px;color:#b9f680;border-top:1px solid #2a4550;padding-top:25px}h3{color:#7de8c5}pre,.box{padding:16px;overflow:auto;border-radius:12px}pre{margin:0}.box{background:#122632;border:1px solid #2b4651;margin-bottom:25px}.box>pre{color:#8fe5d0}.highlight pre{background:#0a1720}.highlight{border-radius:10px}img{display:block;margin:14px 0 0;max-width:100%;border-radius:10px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid #35505a;padding:7px}th{background:#203c49}p,li{direction:rtl;text-align:right}bdi{font-size:12px;letter-spacing:1px;color:#71d3c0}nav{display:flex;gap:14px;flex-wrap:wrap;padding:14px 0}nav a{background:#18303b;border-radius:6px;padding:6px 12px;text-decoration:none;font-weight:600;font-size:14px}pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #49483e }
+.highlight { background: #272822; color: #F8F8F2 }
+.highlight .c { color: #959077 } /* Comment */
+.highlight .err { color: #ED007E; background-color: #1E0010 } /* Error */
+.highlight .esc { color: #F8F8F2 } /* Escape */
+.highlight .g { color: #F8F8F2 } /* Generic */
+.highlight .k { color: #66D9EF } /* Keyword */
+.highlight .l { color: #AE81FF } /* Literal */
+.highlight .n { color: #F8F8F2 } /* Name */
+.highlight .o { color: #FF4689 } /* Operator */
+.highlight .x { color: #F8F8F2 } /* Other */
+.highlight .p { color: #F8F8F2 } /* Punctuation */
+.highlight .ch { color: #959077 } /* Comment.Hashbang */
+.highlight .cm { color: #959077 } /* Comment.Multiline */
+.highlight .cp { color: #959077 } /* Comment.Preproc */
+.highlight .cpf { color: #959077 } /* Comment.PreprocFile */
+.highlight .c1 { color: #959077 } /* Comment.Single */
+.highlight .cs { color: #959077 } /* Comment.Special */
+.highlight .gd { color: #FF4689 } /* Generic.Deleted */
+.highlight .ge { color: #F8F8F2; font-style: italic } /* Generic.Emph */
+.highlight .ges { color: #F8F8F2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #FF4689 } /* Generic.Error */
+.highlight .gh { color: #F8F8F2 } /* Generic.Heading */
+.highlight .gi { color: #A6E22E } /* Generic.Inserted */
+.highlight .go { color: #66D9EF } /* Generic.Output */
+.highlight .gp { color: #FF4689; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { color: #F8F8F2; font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #959077 } /* Generic.Subheading */
+.highlight .gt { color: #66D9EF } /* Generic.Traceback */
+.highlight .kc { color: #66D9EF } /* Keyword.Constant */
+.highlight .kd { color: #66D9EF } /* Keyword.Declaration */
+.highlight .kn { color: #FF4689 } /* Keyword.Namespace */
+.highlight .kp { color: #66D9EF } /* Keyword.Pseudo */
+.highlight .kr { color: #66D9EF } /* Keyword.Reserved */
+.highlight .kt { color: #66D9EF } /* Keyword.Type */
+.highlight .ld { color: #E6DB74 } /* Literal.Date */
+.highlight .m { color: #AE81FF } /* Literal.Number */
+.highlight .s { color: #E6DB74 } /* Literal.String */
+.highlight .na { color: #A6E22E } /* Name.Attribute */
+.highlight .nb { color: #A6E22E } /* Name.Builtin */
+.highlight .nc { color: #A6E22E } /* Name.Class */
+.highlight .no { color: #66D9EF } /* Name.Constant */
+.highlight .nd { color: #A6E22E } /* Name.Decorator */
+.highlight .ni { color: #F8F8F2 } /* Name.Entity */
+.highlight .ne { color: #A6E22E } /* Name.Exception */
+.highlight .nf { color: #A6E22E } /* Name.Function */
+.highlight .nl { color: #F8F8F2 } /* Name.Label */
+.highlight .nn { color: #F8F8F2 } /* Name.Namespace */
+.highlight .nx { color: #A6E22E } /* Name.Other */
+.highlight .py { color: #F8F8F2 } /* Name.Property */
+.highlight .nt { color: #FF4689 } /* Name.Tag */
+.highlight .nv { color: #F8F8F2 } /* Name.Variable */
+.highlight .ow { color: #FF4689 } /* Operator.Word */
+.highlight .pm { color: #F8F8F2 } /* Punctuation.Marker */
+.highlight .w { color: #F8F8F2 } /* Text.Whitespace */
+.highlight .mb { color: #AE81FF } /* Literal.Number.Bin */
+.highlight .mf { color: #AE81FF } /* Literal.Number.Float */
+.highlight .mh { color: #AE81FF } /* Literal.Number.Hex */
+.highlight .mi { color: #AE81FF } /* Literal.Number.Integer */
+.highlight .mo { color: #AE81FF } /* Literal.Number.Oct */
+.highlight .sa { color: #E6DB74 } /* Literal.String.Affix */
+.highlight .sb { color: #E6DB74 } /* Literal.String.Backtick */
+.highlight .sc { color: #E6DB74 } /* Literal.String.Char */
+.highlight .dl { color: #E6DB74 } /* Literal.String.Delimiter */
+.highlight .sd { color: #E6DB74 } /* Literal.String.Doc */
+.highlight .s2 { color: #E6DB74 } /* Literal.String.Double */
+.highlight .se { color: #AE81FF } /* Literal.String.Escape */
+.highlight .sh { color: #E6DB74 } /* Literal.String.Heredoc */
+.highlight .si { color: #E6DB74 } /* Literal.String.Interpol */
+.highlight .sx { color: #E6DB74 } /* Literal.String.Other */
+.highlight .sr { color: #E6DB74 } /* Literal.String.Regex */
+.highlight .s1 { color: #E6DB74 } /* Literal.String.Single */
+.highlight .ss { color: #E6DB74 } /* Literal.String.Symbol */
+.highlight .bp { color: #A6E22E } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #A6E22E } /* Name.Function.Magic */
+.highlight .vc { color: #F8F8F2 } /* Name.Variable.Class */
+.highlight .vg { color: #F8F8F2 } /* Name.Variable.Global */
+.highlight .vi { color: #F8F8F2 } /* Name.Variable.Instance */
+.highlight .vm { color: #F8F8F2 } /* Name.Variable.Magic */
+.highlight .il { color: #AE81FF } /* Literal.Number.Integer.Long */</style><main><bdi>VOLTWORKS　/　TEAM NOTEBOOK</bdi><style>h1,h2,h3{direction:rtl;text-align:right}h2{margin-top:24px}h1{font-size:27px}body{font-size:18px}pre{font-size:15px}details{background:#142c37;margin:15px 0;padding:14px;border-radius:12px}summary{cursor:pointer;text-align:right;direction:rtl;color:#cdf28e}h3{margin-bottom:5px}a{text-decoration:none}li{margin:8px 0}</style><h1>كريس · تجهيز المدخلات</h1><h3>ابدأ بكلامك</h3><p>العداد بيدينا طاقة ربع ساعة. جمعنا كل أربع فترات، وبعدها حطينا جنب كل ساعة قراءات نعرفها قبل بدايتها.</p><p>تدريب عملي — لو الهدف الساعة ٣ العصر، اشرح إن previous هي من ٢ لـ٣، وyesterday هي من ٣ لـ٤ امبارح.</p><h2>٤ · كريس | نجهز المدخلات</h2>
+<p>القراءة اللي بتنتهي الساعة ١٠ تخص ربع الساعة اللي بدأ ٩:٤٥. هنرجع ١٥ دقيقة، ونستخدم floor عشان نحط ٩:٤٥ ضمن ساعة ٩. groupby بتجمع الصفوف اللي ليها نفس الساعة وsum بتجمع استهلاكهم.</p>
+<div class="box"><div class="highlight"><pre><span></span><span class="n">start</span> <span class="o">=</span> <span class="n">fixed</span> <span class="o">-</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timedelta</span><span class="p">(</span><span class="n">minutes</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span>
+<span class="n">hourly</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">start</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">floor</span><span class="p">(</span><span class="s2">"h"</span><span class="p">))[</span><span class="s2">"Usage_kWh"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">hourly</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">hourly</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</pre></div>
+<pre>8760
+date
+2018-01-01 00:00:00    13.72
+2018-01-01 01:00:00    14.30
+2018-01-01 02:00:00    13.76
+Name: Usage_kWh, dtype: float64
+</pre></div><p>shift بتنقل رقم قديم قصاد الساعة اللي بنحاول نتوقعها. بنستخدم آخر ساعة، ونفس الساعة امبارح، ومن أسبوع. أول ١٦٨ ساعة معندهاش أسبوع سابق، فـ dropna بتشيلها من الأمثلة. الهدف الحقيقي لسه في hourly.</p>
+<div class="box"><div class="highlight"><pre><span></span><span class="n">X</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">()</span>
+<span class="n">X</span><span class="p">[</span><span class="s2">"previous"</span><span class="p">]</span> <span class="o">=</span> <span class="n">hourly</span><span class="o">.</span><span class="n">shift</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">X</span><span class="p">[</span><span class="s2">"yesterday"</span><span class="p">]</span> <span class="o">=</span> <span class="n">hourly</span><span class="o">.</span><span class="n">shift</span><span class="p">(</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">X</span><span class="p">[</span><span class="s2">"last_week"</span><span class="p">]</span> <span class="o">=</span> <span class="n">hourly</span><span class="o">.</span><span class="n">shift</span><span class="p">(</span><span class="mi">168</span><span class="p">)</span>
+<span class="n">X</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">X</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</pre></div>
+<pre>                     previous  yesterday  last_week
+date                                               
+2018-01-08 00:00:00     13.58      13.46      13.72
+2018-01-08 01:00:00     14.36      14.10      14.30
+2018-01-08 02:00:00     13.97      13.79      13.76
+</pre></div><p>هنضيف هل اليوم سبت أو أحد. الاتنين رقمه ٠ والسبت ٥ والأحد ٦. get_dummies بتعمل عمود ٠ أو ١ لكل ساعة، وdrop_first بتسيب نص الليل كمرجع. y هي الإجابات في نفس مواعيد X.</p>
+<div class="box"><div class="highlight"><pre><span></span><span class="n">X</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">dayofweek</span> <span class="o">&gt;=</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">X</span><span class="p">[</span><span class="s2">"hour"</span><span class="p">]</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">hour</span>
+<span class="n">X</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">get_dummies</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"hour"</span><span class="p">],</span> <span class="n">drop_first</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">hourly</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">X</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</pre></div>
+<pre>(8592, 27)
+</pre></div><h3>جرّب تجاوب قبل ما تفتح الإجابة</h3><details><summary>ليه عدد الساعات نزل من ٨٧٦٠ لـ٨٥٩٢؟</summary><p>أول أسبوع معندوش قراءة من أسبوع قبله. عشان كده استبعدنا ١٦٨ ساعة من أمثلة التدريب والاختبار.</p></details><details><summary>ليه ٢٧ عمود؟</summary><p>٣ قراءات سابقة + مؤشر ويك إند + ٢٣ عمود للساعة. نص الليل هو المرجع. الانحدار الخطي العادي هنا مش محتاج Scaling.</p></details><h3>آخر جملة</h3><p>أحمد هياخد X وy ويشرح إزاي نقيس التوقعات على ساعات جديدة.</p></main></html>

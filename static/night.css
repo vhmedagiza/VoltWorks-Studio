@@ -1,0 +1,205 @@
+/* Night shift palette. Edit the variables here to retheme the workspace. */
+:root {
+  color-scheme: dark;
+  --ink: #e6f2f3;
+  --soft: #95acb7;
+  --lime: #c8fa88;
+  --green: #73e2bf;
+  --line: #28404b;
+  --paper: #09151d;
+  --panel: #10232e;
+  --well: #152e3b;
+  --deep: #091c25;
+  --actual: #53dfc1;
+  --predict: #ffab68;
+  --reference: #748c9e;
+  --grid: #263e4a;
+}
+body {
+  background: radial-gradient(ellipse at 55% 0, #16303a66, transparent 67%), var(--paper);
+  min-height: 100vh;
+}
+aside {
+  background: #08141b;
+  border-right: 1px solid #203640;
+}
+nav a {
+  color: #a6bec9;
+}
+nav a.active {
+  background: #193833;
+  color: var(--lime);
+  box-shadow: inset 0 0 0 1px #2a4844;
+}
+.site {
+  border-color: var(--line);
+}
+.site i {
+  background: #162c36;
+}
+nav small {
+  color: #7594a6;
+}
+button,
+select,
+input,
+.picker,
+dialog {
+  background: var(--panel);
+  color: var(--ink);
+}
+button.dark,
+.selected {
+  background: #244448;
+  color: #d5f8e7;
+  border-color: #34575c;
+}
+form button.dark {
+  background: var(--lime);
+  color: #102b2b;
+  border-color: transparent;
+}
+button:hover:not(:disabled) {
+  background: #26424d;
+  color: #edfffa;
+}
+button.lime:hover:not(:disabled) {
+  color: #132d2b;
+}
+button.lime {
+  color: #0a2829;
+}
+button:disabled {
+  opacity: 0.54;
+}
+input,
+select {
+  background: #0d1f29;
+  border-color: #34505b;
+}
+.picker input {
+  background: transparent;
+}
+.hero {
+  border: 1px solid #366069;
+  background-color: #0d262f;
+  box-shadow: 0 8px 25px #0002;
+}
+#badge.high {
+  background: #55392a;
+  color: #ffca91;
+}
+#numbers article,
+article {
+  background: linear-gradient(133deg, #142a35, #10212b 82%);
+  border-color: #243c47;
+  color: #a6bfca;
+}
+#numbers strong,
+h2,
+h3 {
+  color: var(--ink);
+}
+.stat-icon {
+  background: #1a403d;
+  color: #70ebc9;
+}
+article:nth-child(2) .stat-icon {
+  background: #43352d;
+  color: #ffb776;
+}
+article:nth-child(3) .stat-icon {
+  background: #2d304e;
+  color: #b6aeff;
+}
+p,
+label:not(.scrub) {
+  color: #b2c7ce;
+}
+small,
+.scale {
+  color: #9eb7c1;
+}
+.key b {
+  border-color: var(--actual);
+}
+.key b:nth-child(2) {
+  border-color: var(--predict);
+}
+.key b:nth-child(3) {
+  border-color: var(--reference);
+}
+.group button {
+  background: var(--well);
+}
+.group button.selected {
+  background: #2b5048;
+  color: var(--lime);
+}
+input[type="range"] {
+  accent-color: var(--green);
+}
+.meter {
+  background: #304856;
+}
+.insight .action {
+  color: var(--lime);
+}
+.clues div,
+.two > div,
+th {
+  background: var(--well);
+  color: #d2e6ec;
+}
+.best {
+  background: #1c413e;
+  color: #9ffac8;
+}
+.pitch {
+  background: radial-gradient(ellipse at top right, #20555c, transparent 68%), var(--deep);
+  border: 1px solid #31505c;
+}
+.pitch h2 {
+  color: var(--lime);
+}
+#game .clues div {
+  background: #d0fff510;
+}
+#game .clues strong {
+  font-size: 21px;
+}
+#bars div {
+  background: #38726b;
+  color: #f0fff7;
+}
+#bars div.peak {
+  background: var(--lime);
+  color: #102f2e;
+}
+.split span {
+  background: #543b2b;
+  color: #ffdca8;
+}
+.split span:first-child {
+  background: #204542;
+  color: #aeffde;
+}
+.split span:last-child {
+  background: #2e3756;
+  color: #d0d7ff;
+}
+.drop {
+  border-color: #416773;
+}
+dialog {
+  border: 1px solid #365663;
+}
+dialog::backdrop {
+  background: #000b11c9;
+  backdrop-filter: blur(4px);
+}
+@media (max-width: 730px) {
+  #models td:first-child {
+    background: var(--well);
+  }
+}
