@@ -1,37 +1,8 @@
-# ⚡ VoltWorks Studio
+# VoltWorks Studio
 
-**مشروع مقدمة في علوم البيانات** · بنتوقّع استهلاك مصنع صلب للساعة الجاية، وبنقارن التوقع بقراءة العداد الحقيقية.
+**Forecast the next hour of electricity use at a steel mill.** Replay a shift, compare your estimate with a real meter reading and see how five classifiers detect high-use hours.
 
-[⬇ تحميل المشروع كامل ZIP](https://github.com/vhmedagiza/VoltWorks-Studio/archive/refs/heads/main.zip)　·　[النوتبوك البسيطة](Intro.ipynb)　·　[تقسيمة التيم وخطة المذاكرة](docs/PLAN.md)
-
-## أبدأ منين؟
-
-1. من زر **Code** الأخضر اختار **Download ZIP** أو استخدم رابط التحميل فوق. فك الضغط بالكامل باستخدام **Extract All** على ويندوز أو دبل كليك على الماك. افتح الفولدر اللي فيه `launch.py` وسيب كل الملفات في أماكنها.
-2. **للمذاكرة بس** افتح `Study.html` في المتصفح بعد فك الضغط، واختار اسمك فوق. كل واحد كمان له ملف في `Team` فيه أسئلة وإجابات. مش محتاج Python أو حساب GitHub للقراءة.
-3. **للتشغيل** ثبّت [Python](https://www.python.org/downloads/) إصدار 3.12 أو 3.13 أو 3.14. على ويندوز فعّل Add Python to PATH لو ظهر في التثبيت. افتح الملف المناسب لجهازك من الجدول.
-4. اكتب رقم الاختيار واضغط Enter. أول تشغيل وأول فتح للنوتبوك محتاجين إنترنت لتنزيل المكتبات. سيب نافذة الأوامر مفتوحة طول ما بتشتغل. لإيقاف التشغيل اضغط Ctrl+C.
-
-| جهازك | التشغيل | لو الدبل كليك مشتغلش، افتح التيرمنال داخل فولدر المشروع |
-|---|---|---|
-| Windows | `Run.bat` | `py -3 launch.py` أو `python launch.py` |
-| macOS | `Run.command` | `python3 launch.py` |
-| Linux | Terminal | `python3 launch.py` |
-
-| الاختيار | بيعمل إيه؟ |
-|---|---|
-| **1** | الداشبورد. لو المتصفح مفتحش، افتح http://127.0.0.1:8510 على نفس الجهاز بعد ظهور رسالة التشغيل |
-| **2** | **ابدأ هنا للمادة**. افتح Intro.ipynb وشغّل الخلايا من الأول بـ Shift + Enter أو Run All |
-| **3** | تشغيل ٩ اختبارات. المفروض تظهر OK |
-| **4** | تدريب الموديلات وتصدير تقارير جديدة في reports |
-| **5** | النوتبوك المتقدمة Start_Here.ipynb لمقارنة خمس خوارزميات للتنبيه |
-
-**تأكد إنك ماشي صح** — أول ساعة 13.72 kWh، وبعد التجميع 8,760 ساعة. آخر نتيجة في النوتبوك البسيطة Model MAE = 27.96 تقريبًا. لو ظهر FileNotFoundError اتأكد إنك فاكك الضغط وإن `data/energy.csv` موجود جنب النوتبوك داخل فولدر data. لو ظهر ModuleNotFoundError ارجع شغّل اختيار 2 من القائمة. لو عايز تفتح الداشبورد والنوتبوك مع بعض شغّل القائمة مرتين في نافذتين مختلفتين.
-
-## Project overview
-
-**Can you forecast a steel mill’s next hour better than a model?** Replay a shift, guess what the meter will read and check the result against a real year of electricity data.
-
-[ابدأ هنا بالمصري](docs/TEAM_AR.md)　·　[Notebook](Start_Here.ipynb)　·　[Model comparison](docs/scores.png)　·　[Data source](https://doi.org/10.24432/C52G8C)
+[Download ZIP](https://github.com/vhmedagiza/VoltWorks-Studio/archive/refs/heads/main.zip) · [Introductory notebook](Intro.ipynb) · [Advanced notebook](Start_Here.ipynb) · [Team guide](docs/TEAM_GUIDE.md) · [Presentation plan](docs/PLAN.md)
 
 ![Dark shift replay with a selected hour, cost estimate and historical meter curve](docs/overview.png)
 
@@ -39,12 +10,31 @@
 |---:|---:|---:|---:|
 | 35,040 | 1 hour | 27.96 kWh | 83.79% |
 
-## Start in two steps
+## Download and run
 
-1. Install **Python 3.12–3.14** with pip. Extract the whole project before opening it. On macOS run **Run.command**, on Windows run **Run.bat**, or run `python3 launch.py` from this directory on Linux. On macOS you can also use `python3 launch.py` in Terminal if the launcher is blocked.
-2. Choose **1** for the dashboard, **2** for the introductory notebook, **3** for tests **4** to rebuild reports or **5** for the advanced notebook. The launcher creates a local virtual environment. The first setup and first notebook launch need internet to install packages. Thereafter, all data, charts, fonts and inference work locally.
+1. Select **Code → Download ZIP** or use the download link above. On Windows, select **Extract All**. On macOS, double-click the archive. Open the folder containing `launch.py` and keep the folder structure intact.
+2. **For offline reading**, open `Study.html` in your browser and select a team card. The advanced walkthrough is in `docs/Walkthrough.html`. Neither requires Python.
+3. **For the interactive project**, install [Python](https://www.python.org/downloads/) 3.12, 3.13 or 3.14 with pip. On Windows, enable the PATH option if offered. Use the launcher below or open a terminal in the extracted folder.
 
-The dashboard opens at [127.0.0.1:8510](http://127.0.0.1:8510). Keep the terminal open. Stop with Ctrl+C. The notebook opens in Jupyter on its own local port. For a read-only walkthrough, open **docs/Walkthrough.html** directly in your browser. No installation needed for that file.
+| Platform | Launcher | Terminal command |
+|---|---|---|
+| Windows | Run.bat | `py -3 launch.py` or `python launch.py` |
+| macOS | Run.command | `python3 launch.py` |
+| Linux | Terminal | `python3 launch.py` |
+
+Enter a number and press Enter. The first setup and first notebook launch require internet access to install dependencies in a local virtual environment.
+
+| Option | What opens |
+|---|---|
+| **1** | Interactive dashboard at http://127.0.0.1:8510 |
+| **2** | Introductory notebook with 13 short code cells. Start here for the course. |
+| **3** | Nine automated checks. A successful run ends with OK. |
+| **4** | Model training and report generation in `reports/` |
+| **5** | Advanced notebook with regression and five classifiers |
+
+Keep the terminal open. Use Ctrl+C to stop the server. To use Jupyter and the dashboard together, start the launcher in two terminals. In Jupyter, choose **Run All** or press **Shift + Enter** for each cell in order.
+
+**Quick check.** The first hour should total 13.72 kWh. The introductory notebook should report an MAE of 27.96 kWh. If a file is missing, check that `data/energy.csv` is inside the extracted project and the notebook is at the project root. For missing Python packages, use launcher option 2.
 
 ### Manual setup
 
@@ -100,7 +90,7 @@ data/energy.csv
 
 | Location | Responsibility |
 |---|---|
-| [Start_Here.ipynb](Start_Here.ipynb) | Egyptian Arabic lesson from raw CSV to one decision, with executed outputs |
+| [Start_Here.ipynb](Start_Here.ipynb) | Advanced analysis with executed examples and model comparisons |
 | [data/](data/) | Original CSV and 24-row upload example |
 | [src/](src/) | Data science functions. Importing these modules does not fit a model |
 | [app.py](app.py) | Flask routes, local server, preparation of the historical replay |
@@ -136,7 +126,7 @@ The first 168 hours supply lag history. The alert threshold is the 75th percenti
 | Random forest · default | 92.76% | 80.83% | 86.98% | 83.79% |
 | Gradient boosting | **92.96%** | 81.36% | **87.30%** | **84.23%** |
 
-Gradient boosting got three more test decisions right than Random forest. Selection remained fixed before test evaluation. The two models answer different questions when comparing regression and classification. Regression reduced MAE by **31.79%** relative to repeating the last reading (41.00 to 27.96 kWh). RMSE was 48.06 kWh and R² was 0.842.
+Gradient boosting got three more test decisions right than Random forest. Selection remained fixed before test evaluation. Regression reduced MAE by **31.79%** relative to repeating the last reading (41.00 to 27.96 kWh). RMSE was 48.06 kWh and R² was 0.842.
 
 Only one site and one year are represented. No live meters, tariff schedules or equipment controls are connected. High use is a statistical category. The price defaults to an example EGP 2/kWh, unrelated to the actual factory tariff. The notes use explicit rules for discussion and do not establish savings. The app fits from source on startup, ignoring serialized files. Rebuild the optional local bundle using option 4.
 
