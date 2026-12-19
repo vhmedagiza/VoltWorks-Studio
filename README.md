@@ -2,7 +2,7 @@
 
 **Forecast the next hour of electricity use at a steel mill.** Replay a shift, compare your estimate with a real meter reading and see how five classifiers detect high-use hours.
 
-[Download ZIP](https://github.com/vhmedagiza/VoltWorks-Studio/archive/refs/heads/main.zip) · [Introductory notebook](Intro.ipynb) · [Advanced notebook](Start_Here.ipynb) · [Team guide](docs/TEAM_GUIDE.md) · [Presentation plan](docs/PLAN.md)
+[Download ZIP](https://github.com/vhmedagiza/VoltWorks-Studio/archive/refs/heads/main.zip) · [Introductory notebook](Intro.ipynb) · [Advanced notebook](Start_Here.ipynb) · [Team guide in Egyptian Arabic](docs/TEAM_AR.md) · [Presentation plan in Egyptian Arabic](docs/PLAN.md)
 
 ![Dark shift replay with a selected hour, cost estimate and historical meter curve](docs/overview.png)
 
@@ -13,7 +13,7 @@
 ## Download and run
 
 1. Select **Code → Download ZIP** or use the download link above. On Windows, select **Extract All**. On macOS, double-click the archive. Open the folder containing `launch.py` and keep the folder structure intact.
-2. **For offline reading**, open `Study.html` in your browser and select a team card. The advanced walkthrough is in `docs/Walkthrough.html`. Neither requires Python.
+2. **For offline reading in Egyptian Arabic**, open `Study.html` in your browser and select a team card. The advanced walkthrough is in `docs/Walkthrough.html`. Neither requires Python.
 3. **For the interactive project**, install [Python](https://www.python.org/downloads/) 3.12, 3.13 or 3.14 with pip. On Windows, enable the PATH option if offered. Use the launcher below or open a terminal in the extracted folder.
 
 | Platform | Launcher | Terminal command |

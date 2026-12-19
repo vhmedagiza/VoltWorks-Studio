@@ -1,25 +1,34 @@
-# Presentation and rehearsal plan
+# VoltWorks | مقدمة في علوم البيانات
 
-Start with [Intro.ipynb](../Intro.ipynb). For offline review, extract the full ZIP and open **Study.html** in a browser. The links at the top open the individual study cards. Each card contains the relevant code, sample output, an exercise and two review questions.
+**للمذاكرة من غير تثبيت** افتح Study.html. فوق هتلاقي اسم كل واحد. تقدر كمان تفتح بطاقتك لوحدها من Team على الموبايل. اضغط على السؤال عشان تظهر الإجابة.
 
-## Four-day preparation schedule
+**للتشغيل** فك الضغط بالكامل، وافتح Intro.ipynb في Jupyter من نفس الفولدر. لازم data/energy.csv يفضل في مكانه. شغّل من الأول بـ Run All أو Shift + Enter. اختيار 2 من قائمة التشغيل بيفتح النوتبوك البسيطة.
 
-| Day | Activity | Completion check |
+لو معندكش المكتبات وبتستخدم Python 3.12 أو 3.13 أو 3.14 شغّل من فولدر النسخة الدراسية. على ويندوز استخدم python بدل python3 حسب تثبيتك.
+
+```bash
+python3 -m pip install pandas matplotlib scikit-learn notebook
+python3 -m notebook Intro.ipynb
+```
+
+## خطة الأربع أيام
+
+| اليوم | المطلوب | علامة إنكم خلصتوا |
 |---|---|---|
-| 1 | Read the introductory notebook together and review individual cards. | Everyone can explain a row and calculate the first hour, 13.72 kWh. |
-| 2 | Run each cell and explain its purpose aloud. | Verify 365 corrected timestamps, 8,760 hours and an MAE of 27.96 kWh. |
-| 3 | Rehearse on the presentation laptop. Swap questions. | Each speaker answers two questions without notes and introduces the next speaker. |
-| 4 | Run the notebook from the beginning and open the dashboard before presenting. | Keep the extracted offline guide and a ZIP backup available. |
+| الأول | افتحوا Study مع بعض، وكل واحد يذاكر بطاقته | الخمسة يقدروا يشرحوا يعني إيه صف واحد وليه أول ساعة 13.72 |
+| التاني | كل واحد يشغّل الخلايا بالترتيب ويشرح جزأه بصوت عالي | اتأكدوا من 365 تصحيح و8760 ساعة و27.96 متوسط خطأ |
+| التالت | بروفة على لاب أحمد، واحد يسأل والتاني يجاوب من غير قراءة | كل واحد يجاوب سؤالين ويشرح جملة التسليم للي بعده |
+| الرابع | شغّلوا من أول خلية وافتحوا الداشبورد قبل المناقشة | جهّزوا Study.html كبديل أوفلاين واحتفظوا بنسخة ZIP |
 
-## Six-minute presentation
+## ترتيب العرض المقترح في ٦ دقايق
 
-| Time | Speaker | Topic | Offline file in Team/ |
-|---|---|---|---|
-| 0:00–0:45 | Data presenter | Objective, units and first four readings | 01-Data.html |
-| 0:45–1:30 | Ziad | Plot the original time gaps | 02-Ziad.html |
-| 1:30–2:30 | Ibrahim | Explain and repair the midnight error | 03-Ibrahim.html |
-| 2:30–3:00 | Ziad | Verify the corrected intervals | 02-Ziad.html |
-| 3:00–4:30 | Chris | Aggregate, create historical features and encode time | 04-Chris.html |
-| 4:30–6:00 | Ahmed | Train, compare MAE and demonstrate one shift | 05-Ahmed.html |
+- العضو الخامس ٤٥ ثانية لعرض السؤال والداتا.
+- زياد ٤٥ ثانية للرسم الأول.
+- إبراهيم دقيقة لتصحيح التاريخ.
+- زياد ٣٠ ثانية لرسم نفس النقط بعد التنظيف.
+- كريس دقيقة ونص لتجهيز المدخلات.
+- أحمد دقيقة ونص للتدريب والتقييم ومثال من الواجهة.
 
-Keep the main presentation focused on linear regression. The [advanced notebook](../Start_Here.ipynb) covers five high-use classifiers. Use the [team guide](TEAM_GUIDE.md) for implementation questions.
+ركزوا على التنبؤ بالكمية. لو اتسألتم عن التنبيهات، وضحوا إنها إضافة مختلفة في التطبيق. النوتبوك مش بتدرّب الخمس مصنفات. التجربة التعليمية بتستخدم نفس مدخلات وتواريخ الانحدار الخطي في المشروع الكامل.
+
+مصدر البيانات [Steel Industry Energy Consumption](https://doi.org/10.24432/C52G8C) · Sathishkumar V E, Changsun Shin & Yongyun Cho (2021), UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ملف البيانات الأصلي من غير تغيير في المحتوى.
